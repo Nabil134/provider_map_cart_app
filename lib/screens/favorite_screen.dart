@@ -45,7 +45,7 @@ class FavoriteScreen extends StatelessWidget {
           itemCount: favList.length,
           gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
           crossAxisCount: 2,
-          childAspectRatio: 0.65,
+          childAspectRatio: 0.57,
           crossAxisSpacing: 12,
           mainAxisSpacing: 12,
         ), itemBuilder: (context, index) {

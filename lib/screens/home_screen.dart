@@ -48,6 +48,7 @@ fontWeight: FontWeight.w600,
         ],
       ),
       body: SingleChildScrollView(
+        keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 14,vertical: 14),
           child: Column(children: [
@@ -82,7 +83,7 @@ Container(
               shrinkWrap: true,
               gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
               crossAxisCount: 2,
-              childAspectRatio: 0.65,
+              childAspectRatio: 0.57,
               crossAxisSpacing: 12,
               mainAxisSpacing: 12,
             ), itemBuilder: (context, index) {
@@ -131,7 +132,8 @@ return InkWell(
 
     ),
 
-    Text(product.title,style: TextStyle(
+    Text(product.title,
+      style: TextStyle(
 
         fontWeight: FontWeight.w500,
 
